@@ -10,7 +10,7 @@
   * 오늘의 목표
 
 # Commit Convention
-* [#issue number] Feat: title
+* 타입: title - 클래스 [#issue number]
   
 | 타입 | 설명 |
 |--|--|
