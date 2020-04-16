@@ -4,6 +4,7 @@
 |---|---|---|---|
 | 2020-04-09 | sample api 기록 | 1.0 | Dingo |
 | 2020-04-14 | crud card api 기록 | 1.1 | Dingo |
+| 2020-04-16 | delete card api 수정 | 1.2 | Dingo |
 
 # API 목록
 
@@ -183,24 +184,11 @@ DELETE **/projects/{projectId}/categories/{categoryId}/cards/{cardId}**
 
 application/json
 
-### Request body
-
-```json
-{
-    "title": "타이틀",
-    "contents": "컨텐츠"
-}
-```
-
 ---
 
 ### Success response
 
 Status code: 202
-
-```
-success
-```
 
 ### Fail response
 
