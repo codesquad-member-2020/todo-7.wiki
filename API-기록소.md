@@ -180,10 +180,6 @@ Status code: 404
 
 DELETE **/projects/{projectId}/categories/{categoryId}/cards/{cardId}**
 
-### Content type
-
-application/json
-
 ---
 
 ### Success response
