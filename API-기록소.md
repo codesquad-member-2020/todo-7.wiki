@@ -4,7 +4,8 @@
 |---|---|---|---|
 | 2020-04-09 | sample api 기록 | 1.0 | Dingo |
 | 2020-04-14 | crud card api 기록 | 1.1 | Dingo |
-| 2020-04-16 | delete card api 수정 | 1.2 | Dingo |
+| 2020-04-16 | delete card api 추가 | 1.2 | Dingo |
+| 2020-04-16 | card 이동 api 추가 | 1.3 | Poogle |
 
 # API 목록
 
@@ -185,6 +186,82 @@ DELETE **/projects/{projectId}/categories/{categoryId}/cards/{cardId}**
 ### Success response
 
 Status code: 202
+
+### Fail response
+
+Status code: 404
+
+```json
+{
+    "timestamp": "2020-04-14T11:31:56.009+0000",
+    "status": 404,
+    "error": "Not Found",
+    "message": "Project 4 does not exist"
+}
+```
+
+## 5. Card 이동
+
+### Method & Path
+
+PUT **/projects/{projectId}/categories/{categoryId}**
+
+### Content-type
+
+application/json
+
+### Request Body
+
+```
+{
+	"cardId": 1,
+	"prevCardId": 2 or null
+}
+```
+
+### description
+
+옮기고 싶은 card id를 request body `cardId` value로 추가한다. 카드를 옮기고 싶은 위치는 {categoryId}를 path 변수에 추가하고, 카드 위치는 넣고 싶은 위치 이전 카드의 id를 `prevCardId`에 넣는다.
+
+---
+
+### Success response
+
+Status code: 200
+
+```json
+{
+    "id": 1,
+    "title": "Todo Project",
+    "categories": [
+        {
+            "id": 1,
+            "title": "해야 할 일",
+            "cards": [
+                {
+                    "id": 2,
+                    "contents": "할 일 2"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "title": "하고 있는 일",
+            "cards": [
+                {
+                    "id": 1,
+                    "contents": "할 일 1"
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "title": "완료된 일",
+            "cards": []
+        }
+    ]
+}
+```
 
 ### Fail response
 
