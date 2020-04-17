@@ -6,6 +6,7 @@
 | 2020-04-14 | crud card api 기록 | 1.1 | Dingo |
 | 2020-04-16 | delete card api 추가 | 1.2 | Dingo |
 | 2020-04-16 | card 이동 api 추가 | 1.3 | Poogle |
+| 2020-04-17 | token 발행 api 추가 | 1.4 | Poogle |
 
 # API 목록
 
@@ -219,7 +220,7 @@ application/json
 }
 ```
 
-### description
+### Description
 
 옮기고 싶은 card id를 request body `cardId` value로 추가한다. 카드를 옮기고 싶은 위치는 {categoryId}를 path 변수에 추가하고, 카드 위치는 넣고 싶은 위치 이전 카드의 id를 `prevCardId`에 넣는다.
 
@@ -274,4 +275,27 @@ Status code: 404
     "error": "Not Found",
     "message": "Project 4 does not exist"
 }
+```
+## 6. Token 발행
+
+### Method & Path
+
+GET **/auth/{userId}**
+
+### Description
+
+최초 로그인 시 발행되는 토큰. Response Header의 Authorization에 토큰이 발행된다.
+
+---
+
+### Success response
+
+Status code: 202
+
+```
+HTTP/1.1 202
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+Authorization: 발행된 토큰
 ```
