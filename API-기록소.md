@@ -33,37 +33,28 @@ Status code: 200
     "categories": [
         {
             "id": 1,
-            "title": "해야 할 일",
+            "title": "To do",
             "cards": [
                 {
                     "id": 1,
-                    "contents": "할 일 1"
-                },
-                {
-                    "id": 2,
-                    "contents": "할 일 2"
+                    "title": "말 예쁘게 하기",
+                    "contents": "경청이 중요합니다!",
+                    "position": 0
                 }
-            ]
+            ],
+            "position": 0
         },
         {
             "id": 2,
-            "title": "하고 있는 일",
-            "cards": [
-                {
-                    "id": 3,
-                    "contents": "하는 중 1"
-                }
-            ]
+            "title": "In progress",
+            "cards": [],
+            "position": 1
         },
         {
             "id": 3,
-            "title": "완료된 일",
-            "cards": [
-                {
-                    "id": 4,
-                    "contents": "다함 1"
-                }
-            ]
+            "title": "Done",
+            "cards": [],
+            "position": 2
         }
     ]
 }
@@ -237,28 +228,28 @@ Status code: 200
     "categories": [
         {
             "id": 1,
-            "title": "해야 할 일",
-            "cards": [
-                {
-                    "id": 2,
-                    "contents": "할 일 2"
-                }
-            ]
-        },
-        {
-            "id": 2,
-            "title": "하고 있는 일",
+            "title": "To do",
             "cards": [
                 {
                     "id": 1,
-                    "contents": "할 일 1"
+                    "title": "말 예쁘게 하기",
+                    "contents": "경청이 중요합니다!",
+                    "position": 0
                 }
-            ]
+            ],
+            "position": 0
+        },
+        {
+            "id": 2,
+            "title": "In progress",
+            "cards": [],
+            "position": 1
         },
         {
             "id": 3,
-            "title": "완료된 일",
-            "cards": []
+            "title": "Done",
+            "cards": [],
+            "position": 2
         }
     ]
 }
