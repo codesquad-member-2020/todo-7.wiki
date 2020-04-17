@@ -205,7 +205,7 @@ Status code: 404
 
 ### Method & Path
 
-PUT **/projects/{projectId}/categories/{categoryId}**
+PUT **/projects/{projectId}/categories/{categoryId}/cards**
 
 ### Content-type
 
